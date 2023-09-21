@@ -1,1 +1,0 @@
-wget -O - https://raw.githubusercontent.com/zahidferz/script/master/script.sh | bash
